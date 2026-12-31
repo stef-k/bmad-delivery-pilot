@@ -1,0 +1,9 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Collections"
+description = "Implement CSV collection boundaries from issue 1."
+verify = "Check rejection and round trip per SPEC.md."
+covers = ["REQ-01"]
+risk = "low"
+refine = true
