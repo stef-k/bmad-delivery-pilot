@@ -1,0 +1,4 @@
+repository = "stef-k/bmad-delivery-pilot"
+base = "main"
+[required]
+"CSV contract" = 15368
