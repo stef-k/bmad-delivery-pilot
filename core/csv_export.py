@@ -1,7 +1,7 @@
 """Bounded CSV interchange for app-selected columns and authorized rows."""
 import csv
 import math
-from collections.abc import Mapping
+from collections.abc import Mapping, Set
 from datetime import date, datetime
 from io import BytesIO, StringIO
 from itertools import islice
@@ -32,7 +32,7 @@ def _cell(value):
 
 
 def _items(values):
-    if isinstance(values, (str, bytes, bytearray, Mapping)):
+    if isinstance(values, (str, bytes, bytearray, memoryview, Mapping, Set)):
         raise CsvExportError("Supply headers and rows as sequences of fields.")
     try:
         return iter(values)
